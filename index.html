@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My First Web Site</title>
+  </head>
+  <body>
+    <!-- ctrl+/ in order to write the notes -->
+    hellow world!!!! hlooooo how are you. ghsdfhsgd ksdkyufuweygr shdgcush
+    sgdfhywehhv sndfhgserqukjwguethqgww asfdhwtdwhqg sdgfwhwhw asgdfwhtfhaw
+    awgdfhawfagnbwvvag wnwgfdhawd sdgawfhy
+    <!-- Headings 1 - 6 -->
+
+    <h1>This is Heading one. H1 is e element used</h1>
+    <h2>This is heading 2. H2 is the element used</h2>
+    <h3>This is heading 3. H3 is the element used</h3>
+    <h4>This is heading 4. H4 is the element used</h4>
+    <h5>This is heading 5. H5 is the element used</h5>
+    <h6>This is heading 6. H6 is the element used</h6>
+
+    <!-- ctrl+d in order to choose another occurance to make multiple changes -->
+
+    <!-- Paragraph Element p, when 2 p element is used you see huge gap-->
+    <p>
+      hellow world!!!! hlooooo how are you. ghsdfhsgd ksdkyufuweygr shdgcush
+      sgdfhywehhv sndfhgserqukjwguethqgww asfdhwtdwhqg sdgfwhwhw asgdfwhtfhaw
+      awgdfhawfagnbwvvag wnwgfdhawd sdgawfhy
+    </p>
+    <p>
+      hellow world!!!! hlooooo how are you. ghsdfhsgd ksdkyufuweygr shdgcush
+      sgdfhywehhv sndfhgserqukjwguethqgww asfdhwtdwhqg sdgfwhwhw asgdfwhtfhaw
+      awgdfhawfagnbwvvag wnwgfdhawd sdgawfhy
+    </p>
+    <!-- div when using div the gap between the paragraph will be less. Doesn't come with extra margin-->
+    <div>I am typing div for test purposes</div>
+
+    <!-- Block level take fill with, inline will take only required space -->
+    <span>I am typing span for test</span>
+    <span>I am typing span for test</span>
+    <span>I am typing span for test</span>
+    <span>I am typing span for test</span>
+    <!-- Nested Elements are a element that is written inside 1 element-->
+    <div>
+      <h2>About Myself</h2>
+      <hr />
+      <div>
+        <p>I live in Sydney.</p>
+        <p>I live in Sydney.</p>
+      </div>
+    </div>
+    <!-- a element is a anchor. href attribute should always comes with it and this will help to navigate and create link to go to different page / if we want link to navigate actual website then need to provide absolute path or website details-->
+
+    <a href="">About Me</a>
+    <a href="contact.html">Contact</a>
+    <a href="https://www.google.com/" target="_blank">Google</a>
+    <!-- Target blank is used in order to open the link in different or new tab so hat we can stay on the same page -->
+    <!-- Semantic Elements -->
+    <section>
+      <h2>New Article</h2>
+
+      <article>
+        <h4>How to learn Coding</h4>
+        <hr />
+        <p>
+          This paragraph is just for test and learning purposes. Helloo
+          everyone. How are you.
+        </p>
+      </article>
+
+      <article>
+        <h4>How to learn Coding</h4>
+        <hr />
+        <p>
+          This paragraph is just for test and learning purposes. Helloo
+          everyone. How are you.
+        </p>
+      </article>
+
+      <article>
+        <h4>How to learn Coding</h4>
+        <hr />
+        <p>
+          This paragraph is just for test and learning purposes. Helloo
+          everyone. How are you.
+        </p>
+      </article>
+
+      <article>
+        <h4>How to learn Coding</h4>
+        <hr />
+        <p>
+          This paragraph is just for test and learning purposes. Helloo
+          everyone. How are you.
+        </p>
+      </article>
+    </section>
+    <!-- data management -->
+    <!-- List -->
+
+    <!-- Order List -->
+    <h4>Learning List</h4>
+    <!-- Options - 1, a, A, i, I are numbrering sequence-->
+    <ol type="1">
+      <li>HTML</li>
+      <li>CSS</li>
+      <ul>
+        <li>Flex Box</li>
+        <li>Grid System</li>
+      </ul>
+      <li>Java script</li>
+      <ol type="a">
+        <li>Python</li>
+        <li>HTML</li>
+      </ol>
+    </ol>
+    <!-- Unorder List -->
+    <!-- element and * number will help you create multiple element as required -->
+    <h4>Programming Language:</h4>
+    <!-- options - disc, circle, square -->
+    <ul type="square">
+      <li>Java script</li>
+      <li>CSS</li>
+      <li>HTML</li>
+    </ul>
+    <!-- table -->
+    <table border="1">
+      <!-- head part th is used for heading for the tale -->
+      <thead>
+        <th>#</th>
+        <th>Fist Name</th>
+        <th>Last Name</th>
+        <th>Phone</th>
+        <th>Email</th>
+      </thead>
+      <!-- tr is used for rows and td is used to define column -->
+      <!-- shift+alt+down arro to copy and tr>td*number to create a row table -->
+      <tbody>
+        <tr>
+          <td>1.</td>
+          <td>Rajani</td>
+          <td>Mishra</td>
+          <td>044444</td>
+          <td>stgdtffy@gmail.com</td>
+        </tr>
+
+        <tr>
+          <td>2.</td>
+          <td>Suraj</td>
+          <td>Bhujel</td>
+          <td>0488888</td>
+          <td>bhujel@gmail.com</td>
+        </tr>
+        <tr>
+          <td>3.</td>
+          <td colspan="2">Suraj</td>
+          <!-- colspan is used to expand the column i8n case there is no data available -->
+          <td>0488888</td>
+          <td>bhujel@gmail.com</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- multimedia -->
+
+    <!-- image -->
+
+    <!-- use width  or height in order to control the size of picture / alt is used to define what is picture about incase the path didn't work -->
+
+    <img
+      src="https://jooinn.com/images/landscape-251.jpg"
+      width="300px"
+      alt="Nature"
+    />
+
+    <img src="landscape-251.jpg" width="300px" />
+
+    <!-- audio -->
+
+    <audio
+      controls
+      autoplay
+      src="upload the audio and configure here"
+      muted
+    ></audio>
+    <audio controls>
+      <source src="" type="audio/mpeg" />
+    </audio>
+
+    <!-- video / autoplay to keep on playing/ Loop to make picture play forever/ controls if you want the play buttons to show up-->
+    <video autoplay controls loop>
+      <source src="galaxy.mp4" type="video/mp4" />
+    </video>
+
+    <a href="form.html">Register Now</a>
+  </body>
+</html>
